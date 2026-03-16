@@ -1,0 +1,5 @@
+{"jsonrpc":"2.0","method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{"root":{"listChanged":true},"sampling":{},"elicitation":{}},"clientInfo":{"name":"mcp-demo","title":"Example MCP Client","version":"1.0.0"}},"id":1}
+
+{"jsonrpc":"2.0","method":"tools/list","params":{},"id":1}
+
+{"jsonrpc":"2.0","method":"tools/call","params":{"name":"sum","arguments":{"a":1,"b":3}},"id":2}

@@ -1,0 +1,4 @@
+{"jsonrpc":"2.0","method":"sum","params":{"a":5,"b":3},"id":1}
+
+
+{"jsonrpc":"2.0","method":"createFile","params":{"filename":"C:/Users/1/Desktop/HelloMCP.txt","content":"Hello MCP!"},"id":2}
